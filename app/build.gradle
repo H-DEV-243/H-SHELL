@@ -21,11 +21,11 @@ android {
         includeInBundle = false
     }
 
-    namespace 'in.sunilpaulmathew.ashell'
+    namespace 'h.shell'
     compileSdkVersion 37
 
     defaultConfig {
-        applicationId "in.sunilpaulmathew.ashell"
+        applicationId "h.shell"
         minSdk 24
         targetSdk 37
         versionCode 28
