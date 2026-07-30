@@ -20,4 +20,8 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep class h.shell.services.ShellService
+-keep class h.shell.services.ShellService { *; }
+-keep interface h.shell.IShellService { *; }
+-keep class h.shell.IShellService$* { *; }
+-keep interface h.shell.IShellCallback { *; }
+-keep class h.shell.IShellCallback$* { *; }
