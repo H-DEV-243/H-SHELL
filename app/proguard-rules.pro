@@ -20,4 +20,4 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep class in.sunilpaulmathew.ashell.services.ShellService
+-keep class h.shell.services.ShellService
