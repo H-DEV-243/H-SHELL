@@ -12,8 +12,8 @@ import java.util.List;
 import h.shell.BuildConfig;
 import h.shell.services.ShellService;
 import rikka.shizuku.Shizuku;
-import sunilpaulmathew.ashell.IShellCallback;
-import sunilpaulmathew.ashell.IShellService;
+import h.shell.IShellCallback;
+import h.shell.IShellService;
 
 /*
  * Created by sunilpaulmathew <sunil.kde@gmail.com> on November 12, 2022
@@ -134,3 +134,4 @@ public class ShizukuShell {
     }
 
 }
+

@@ -2,10 +2,10 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="1024"
-    android:viewportHeight="1024">
-    <group
-        android:name="ashell_icon_group"
+    android:viewportWidth="1400"
+    android:viewportHeight="1400">
+    <group android:translateX="188" android:translateY="188">
+    <group android:name="ashell_icon_group"
         android:pivotX="512"
         android:pivotY="512">
         <group
@@ -67,4 +67,6 @@
                 android:pathData="M284.343,511.988L739.929,511.995C739.928,544.95 739.603,578.756 740.077,611.663C739.63,630.987 740.634,649.166 738.729,668.503C733.101,721.386 708.77,770.521 670.12,807.052C626.244,849.095 567.472,872.002 506.717,870.739C496.382,870.476 487.668,869.566 477.38,868.284C468.984,865.955 459.886,864.939 450.458,862.176C412.948,851.4 378.738,831.389 350.959,803.976C312.543,766.02 289.1,715.485 284.929,661.642C283.656,645.548 284.331,622.288 284.338,605.668Z" />
         </group>
     </group>
+    </group>
 </vector>
+

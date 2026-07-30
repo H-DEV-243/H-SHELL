@@ -1,6 +1,6 @@
-package sunilpaulmathew.ashell;
+package h.shell;
 
-import sunilpaulmathew.ashell.IShellCallback;
+import h.shell.IShellCallback;
 
 interface IShellService {
     String runShellCommand(String command) = 0;

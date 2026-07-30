@@ -6,8 +6,8 @@ import java.io.BufferedReader;
 import java.io.File;
 import java.io.InputStreamReader;
 
-import sunilpaulmathew.ashell.IShellCallback;
-import sunilpaulmathew.ashell.IShellService;
+import h.shell.IShellCallback;
+import h.shell.IShellService;
 
 /*
  * Created by sunilpaulmathew <sunil.kde@gmail.com> on Sept. 18, 2025
