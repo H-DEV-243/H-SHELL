@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:propertyName="rotation"
+    android:duration="1600"
+    android:valueFrom="0"
+    android:valueTo="0"
+    android:valueType="floatType"
+    android:repeatCount="infinite"
+    android:repeatMode="restart">
+    <keyframe android:fraction="0.0" android:value="0" />
+    <keyframe android:fraction="0.2" android:value="-8" />
+    <keyframe android:fraction="0.4" android:value="8" />
+    <keyframe android:fraction="0.6" android:value="-4" />
+    <keyframe android:fraction="0.8" android:value="4" />
+    <keyframe android:fraction="1.0" android:value="0" />
+</objectAnimator>

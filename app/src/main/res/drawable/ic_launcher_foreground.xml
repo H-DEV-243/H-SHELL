@@ -1,15 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="24"
-    android:viewportHeight="24"
-    android:tint="@color/colorWhite">
-  <group android:scaleX="0.493"
-      android:scaleY="0.493"
-      android:translateX="6.084"
-      android:translateY="6.084">
-    <path
-        android:fillColor="@color/colorWhite"
-        android:pathData="M5,16c0,3.87 3.13,7 7,7s7,-3.13 7,-7v-4L5,12v4zM16.12,4.37l2.1,-2.1 -0.82,-0.83 -2.3,2.31C14.16,3.28 13.12,3 12,3s-2.16,0.28 -3.09,0.75L6.6,1.44l-0.82,0.83 2.1,2.1C6.14,5.64 5,7.68 5,10v1h14v-1c0,-2.32 -1.14,-4.36 -2.88,-5.63zM9,9c-0.55,0 -1,-0.45 -1,-1s0.45,-1 1,-1 1,0.45 1,1 -0.45,1 -1,1zM15,9c-0.55,0 -1,-0.45 -1,-1s0.45,-1 1,-1 1,0.45 1,1 -0.45,1 -1,1z"/>
-  </group>
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <group
+        android:name="ashell_icon_group"
+        android:pivotX="512"
+        android:pivotY="512">
+        <group
+            android:name="head_group"
+            android:pivotX="512"
+            android:pivotY="479">
+            <!-- TETE (Head & Antennas Contour) -->
+            <path
+                android:name="head_path"
+                android:fillColor="#00000000"
+                android:strokeColor="#FEFEFE"
+                android:strokeWidth="20"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:trimPathStart="0"
+                android:trimPathEnd="1"
+                android:pathData="M336.423,168.399C361.452,192.862 385.971,218.627 410.997,243.159C419.538,239.769 426.249,235.834 435.779,232.53C497.964,210.971 554.35,215.362 613.097,243.18L664.089,192.115C671.569,184.627 680.061,175.5 687.778,168.543C696.13,176.765 706.478,186.817 714.146,195.484C692.632,218.281 668.434,240.97 646.314,263.594C652.069,267.913 657.055,271.837 662.481,276.575C707.721,316.085 735.411,371.949 739.458,431.876C740.249,447.458 739.973,463.474 739.933,479.115L284.331,479.07C284.27,458.645 283.557,436.912 286.122,416.743C293.098,365.807 317.191,318.758 354.444,283.327C361.846,276.203 369.74,269.949 377.846,263.659C355.798,240.89 331.3,218.22 309.771,195.258C318.675,186.619 327.557,177.216 336.423,168.399Z" />
+            <!-- YEUX (Eyes Contours) -->
+            <group
+                android:name="eyes_group"
+                android:pivotX="512"
+                android:pivotY="382">
+                <path
+                    android:name="right_eye"
+                    android:fillColor="#00000000"
+                    android:strokeColor="#FEFEFE"
+                    android:strokeWidth="20"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round"
+                    android:trimPathStart="0"
+                    android:trimPathEnd="1"
+                    android:pathData="M604.55,349.823C622.412,346.88 639.254,359.044 642.075,376.925C644.896,394.807 632.617,411.565 614.717,414.264C596.988,416.938 580.425,404.802 577.631,387.092C574.837,369.382 586.86,352.737 604.55,349.823Z" />
+                <path
+                    android:name="left_eye"
+                    android:fillColor="#00000000"
+                    android:strokeColor="#FEFEFE"
+                    android:strokeWidth="20"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round"
+                    android:trimPathStart="0"
+                    android:trimPathEnd="1"
+                    android:pathData="M409.11,349.869C426.782,346.917 443.52,358.792 446.572,376.448C449.623,394.103 437.842,410.908 420.205,414.059C402.426,417.235 385.457,405.339 382.381,387.543C379.305,369.746 391.296,352.845 409.11,349.869Z" />
+            </group>
+        </group>
+        <!-- BAS (Body Contour) -->
+        <group
+            android:name="body_group"
+            android:pivotX="512"
+            android:pivotY="512">
+            <path
+                android:name="body_path"
+                android:fillColor="#00000000"
+                android:strokeColor="#FEFEFE"
+                android:strokeWidth="20"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:trimPathStart="0"
+                android:trimPathEnd="1"
+                android:pathData="M284.343,511.988L739.929,511.995C739.928,544.95 739.603,578.756 740.077,611.663C739.63,630.987 740.634,649.166 738.729,668.503C733.101,721.386 708.77,770.521 670.12,807.052C626.244,849.095 567.472,872.002 506.717,870.739C496.382,870.476 487.668,869.566 477.38,868.284C468.984,865.955 459.886,864.939 450.458,862.176C412.948,851.4 378.738,831.389 350.959,803.976C312.543,766.02 289.1,715.485 284.929,661.642C283.656,645.548 284.331,622.288 284.338,605.668Z" />
+        </group>
+    </group>
 </vector>

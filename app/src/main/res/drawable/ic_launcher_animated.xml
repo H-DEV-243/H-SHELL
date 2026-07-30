@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_launcher_foreground">
+    <!-- Path Drawing Animators (Drawing Contour Animation) -->
+    <target
+        android:name="head_path"
+        android:animation="@animator/path_draw_head" />
+    <target
+        android:name="body_path"
+        android:animation="@animator/path_draw_body" />
+    <target
+        android:name="left_eye"
+        android:animation="@animator/path_draw_eyes" />
+    <target
+        android:name="right_eye"
+        android:animation="@animator/path_draw_eyes" />
+    <!-- Secondary Motion Animators -->
+    <target
+        android:name="head_group"
+        android:animation="@animator/icon_head_wiggle" />
+    <target
+        android:name="ashell_icon_group"
+        android:animation="@animator/icon_pulse" />
+</animated-vector>
