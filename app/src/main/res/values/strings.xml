@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation" >
-    <string name="app_name" translatable="false">aShell</string>
+    <string name="app_name" translatable="false">H-SHELL</string>
 
     <string name="app_summary">Effortlessly execute ADB commands on your Shizuku-enabled Android device.</string>
     <string name="app_theme">App theme</string>
