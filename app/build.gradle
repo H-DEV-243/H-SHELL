@@ -2,16 +2,16 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-def keystoreFile = rootProject.file("app/sp.jks")
+def keystoreFile = rootProject.file("app/h_shell.jks")
 
 android {
     if (keystoreFile.exists()) {
         signingConfigs {
             release {
-                storeFile file("sp.jks")
-                storePassword "smartpack"
-                keyAlias "sp_key1"
-                keyPassword "smartpack"
+                storeFile file("h_shell.jks")
+                storePassword "                          -------------------------Hans.Hugo.Napoleon.H"
+                keyAlias "h_shell_key"
+                keyPassword "                          -------------------------Hans.Hugo.Napoleon.H"
             }
         }
     }
